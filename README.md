@@ -1,7 +1,17 @@
-# Portfolio
+# Marks Kolesniks · Portfolio Collection
 
-A plain HTML page with my education, skills, projects and contacts.
+Five personal portfolio websites with the same content in five design styles, plus a landing page and an all-in-one switcher.
+Built with plain HTML5, CSS3 and JavaScript (no build step).
 
-## Run
+| # | Style | Folder |
+|---|-------|--------|
+| 01 | Modern Developer: minimalist, light/dark mode | `01-modern/` |
+| 02 | Creative Digital Identity: bold, artistic | `02-creative/` |
+| 03 | Future Tech Professional: dark neon, terminal intro | `03-future-tech/` |
+| 04 | My Journey & Achievements: editorial timeline | `04-journey/` |
+| 05 | Premium Personal Brand: elegant, refined | `05-premium/` |
 
-Open `index.html` in a browser. Replace the text in [brackets] and `USERNAME` in the GitHub links with your own details.
+- `index.html`: landing page linking all five
+- `all-in-one.html`: one page with a switcher (keys 1–5)
+
+Open `index.html` in a browser, or enable GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).
